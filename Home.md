@@ -108,7 +108,7 @@ gantt
         <th>menu</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/user-attachments/assets/211f8e6c-f3f7-4051-b584-37a710c11fa1" alt="image"></td>
+        <td style="text-align: center"><img src="https://github.com/user-attachments/assets/211f8e6c-f3f7-4051-b584-37a710c11fa1" alt="image"></td>
         <td><img src="https://github.com/user-attachments/assets/5dc4ba55-961b-402f-8d4b-09be8de36da0" alt="image"></td>
     </tr>
 </table>
