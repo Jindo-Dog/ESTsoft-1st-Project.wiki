@@ -97,7 +97,7 @@ gantt
         <td><img src="https://github.com/user-attachments/assets/df4e7ee8-1a21-4d1f-b831-dca77a67dfdb" alt="image"></td>
     </tr>
     <tr>
-        <td colspan="2">modal</td>
+        <th colspan="2">modal</th>
     </tr>
     <tr>
         <td><img src="https://github.com/user-attachments/assets/a365a8e4-9b3e-489c-9b52-0ae6c4ec08f0" alt="image"></td>
