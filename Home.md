@@ -104,7 +104,7 @@ gantt
         <td><img src="https://github.com/user-attachments/assets/27f21b2b-8b15-4453-aacf-3d20bf96a349" alt="image"></td>
     </tr>
     <tr style="text-align: center">
-        <td>hover</td>
+        <td style="text-align: center">hover</td>
         <td>menu</td>
     </tr>
     <tr>
