@@ -104,8 +104,8 @@ gantt
         <td><img src="https://github.com/user-attachments/assets/27f21b2b-8b15-4453-aacf-3d20bf96a349" alt="image"></td>
     </tr>
     <tr>
-        <td>hover</td>
-        <td>menu</td>
+        <th>hover</th>
+        <th>menu</th>
     </tr>
     <tr>
         <td><img src="https://github.com/user-attachments/assets/211f8e6c-f3f7-4051-b584-37a710c11fa1" alt="image"></td>
