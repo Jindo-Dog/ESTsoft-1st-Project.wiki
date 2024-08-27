@@ -88,7 +88,7 @@ gantt
 ## 5. UI
 
 <table style="text-align: center">
-    <tr style="text-align: center">
+    <tr>
         <th style="width: 50%;">main</th>
         <th style="width: 50%;">mobile</th>
     </tr>
@@ -96,15 +96,15 @@ gantt
         <td><img src="https://github.com/user-attachments/assets/f7e136e2-a464-47ba-9b7a-c751bd805e2b" alt="image"></td>
         <td><img src="https://github.com/user-attachments/assets/df4e7ee8-1a21-4d1f-b831-dca77a67dfdb" alt="image"></td>
     </tr>
-    <tr style="text-align: center">
+    <tr>
         <td colspan="2">modal</td>
     </tr>
     <tr>
         <td><img src="https://github.com/user-attachments/assets/a365a8e4-9b3e-489c-9b52-0ae6c4ec08f0" alt="image"></td>
         <td><img src="https://github.com/user-attachments/assets/27f21b2b-8b15-4453-aacf-3d20bf96a349" alt="image"></td>
     </tr>
-    <tr style="text-align: center">
-        <td style="text-align: center">hover</td>
+    <tr>
+        <td>hover</td>
         <td>menu</td>
     </tr>
     <tr>
