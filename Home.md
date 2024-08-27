@@ -87,7 +87,7 @@ gantt
 
 ## 5. UI
 
-<table style="text-align: center; align-items: center">
+<table style="text-align: center; align-content: center">
     <tr>
         <th style="width: 50%;">main</th>
         <th style="width: 50%;">mobile</th>
